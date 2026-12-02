@@ -376,5 +376,14 @@ Please add more alternatives to the list by creating a pull request or issue ðŸ™
       <td>ERPNext</td>
       <td><a href="https://erpnext.com/" target="_blank">https://erpnext.com/</a></td>
     </tr>
+    <tr>
+      <td>DocuClipper / ProperSoft</td>
+      <td>1. StatementSheet <br/> 2. BookBridge</td>
+      <td>
+        <a href="https://statements.hanzilla.co/" target="_blank">https://statements.hanzilla.co/</a> (<a href="https://github.com/hanzili/qbo-ofx-validator" target="_blank">source</a>)
+        <br />
+        <a href="https://qboconvert.hanzilla.co/" target="_blank">https://qboconvert.hanzilla.co/</a> (<a href="https://github.com/hanzili/csv-to-qbo-cli" target="_blank">source</a>)
+      </td>
+    </tr>
   </tbody>
 </table>
